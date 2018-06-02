@@ -12,3 +12,6 @@ Should you need to update the weighting of an assignment, you can use the `[[upd
 
 # Seeing the current tally of assignments
 The `[[assignments]]` command can be used to check the state of all assignments.  This includes the weighting of each assignment, the total number of players that have been given each assignment as well as their sum in weighted stars, and star breakdowns for each assignment.  Opponent players and weighted stars reflect yesterday's results and should be taken with a grain of salt.  Likewise, the odds column calculates current tallies against opponent activity in that territory for the previous day.  As such, the odds should be used as a guide but by no means taken as gospel.
+
+# Sending reminders to users
+Issuing the `[[send_reminders]]` command will send a reddit PM to all users who opted into reminders the previous day directing them to your assignment website and reminding them to put in a turn.
