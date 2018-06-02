@@ -1,1 +1,2 @@
-Welcome to the cfb-risk-bot wiki!
+# About cfb-risk-bot
+This is a 
