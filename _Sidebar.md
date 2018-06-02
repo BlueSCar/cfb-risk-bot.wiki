@@ -4,4 +4,4 @@
 
 [Maps](https://github.com/BlueSCar/cfb-risk-bot/wiki/Maps)
 
-[Assignments](https://github.com/BlueSCar/cfb-risk-bot/wiki/Stats)
+[Assignments](https://github.com/BlueSCar/cfb-risk-bot/wiki/Assignments)
