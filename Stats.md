@@ -1,8 +1,3 @@
-
-        calculateProbabilityChart,
-        calculateAverageProbabilityChart,
-        getBotUsers,
-
 ## School list
 The `[[teams]]` and `[[territories]]` commands are identical and will each bring up the list of teams/territories supported by other commands.
 
