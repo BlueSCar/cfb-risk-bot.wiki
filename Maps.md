@@ -10,7 +10,7 @@ To create a cumulative heat map, issue the `[[heatmap_cum, <team>]]` command. Th
 ## Normalized Heat Map
 To create a normalized heat map, issue the `[[heatmap_norm, <team>]]` command. The resulting heat map will show a where a team placed its own proportional weighted star power in all territories throughout the course of the whole game with each turn normalized to have equal weighting.
 
-## Normalized Heat Map
+## Relative Heat Map
 To create a relative heat map, issue the `[[heatmap_rel, <team>]]` command. The resulting heat map will show a where a team placed its own weighted star power in all territories throughout the course of the whole game with each turn normalized to have equal weighting.  This differs from the normalized heat map in that this heat map shows the teams star power in proportion to the total star power played by all teams each turn whereas the former only takes into account a team's own star power for each turn.
 
 ## Battle Map
