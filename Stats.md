@@ -26,7 +26,7 @@ The `[[allies, <team1>(, <team2>, <team3>, ...)]]` command displays alliance sta
 The `[[players, <team>]]` command shows a player history for the specified team, broken down by turn.
 
 ## Team MVPs
-The `[[mvps, <team>(, <turn>)]]` command displays a list of MVPs for the specified team on the specified turn.  If no turn is specified, the command defaults to the most recent turn for which data is available.
+The `[[team_mvps, <team>(, <turn>)]]` command displays a list of MVPs for the specified team on the specified turn.  If no turn is specified, the command defaults to the most recent turn for which data is available.
 
 ## Bots _deprecated_
 The `[[bots, <team>]]` command shows the list of users flagged as bots on the specified team along with the last turn each player played.  This command has been deprecated now that the game creators are no longer publicly releasing turn multipliers.
